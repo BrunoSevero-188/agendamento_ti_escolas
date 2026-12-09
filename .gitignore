@@ -1,0 +1,22 @@
+# Dependências e build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Supabase local e temporários
+.supabase/
+supabase/.temp/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+*.log
+coverage/
+test-results/
+playwright-report/
